@@ -1,0 +1,25 @@
+# All DRBSD workshops. Each was held together with a bigger conference (host): sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), isc = ISC (ISC High Performance, the International Supercomputing Conference).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2017, dates: "June 22, 2017", place: "Frankfurt, Germany", web: "https://doi.org/10.1007/978-3-319-67630-2", program: "drbsd2017.txt", checked: true, host: isc}   # 1st DRBSD
+- {n: 2, year: 2017, dates: "November 17, 2017", place: "Denver, Colorado, USA", web: "https://web.njit.edu/~qliu/drbsd2.html", program: "drbsd2017b.txt", checked: true, host: sc}   # 2nd DRBSD
+- {n: 3, year: 2018, dates: "June 28, 2018", place: "Frankfurt, Germany", web: "", program: "", checked: false, host: isc}   # 3rd DRBSD
+- {n: 4, year: 2018, dates: "November 11, 2018", place: "Dallas, Texas, USA", web: "https://web.njit.edu/~qliu/drbsd4.html", program: "drbsd2018b.txt", checked: true, host: sc}   # 4th DRBSD
+- {n: 5, year: 2019, dates: "November 17, 2019", place: "Denver, Colorado, USA", web: "https://web.njit.edu/~qliu/drbsd5.html", program: "drbsd2019.txt", checked: true, host: sc}   # 5th DRBSD
+- {n: 6, year: 2020, dates: "November 2020", place: "online (SC20, Atlanta, Georgia, USA)", web: "", program: "", checked: false, host: sc}   # 6th DRBSD
+- {n: 7, year: 2021, dates: "November 14, 2021", place: "St. Louis, Missouri, USA", web: "https://doi.org/10.1109/DRBSD-754563.2021", program: "drbsd2021.txt", checked: true, host: sc}   # 7th DRBSD
+- {n: 8, year: 2022, dates: "November 2022", place: "Dallas, Texas, USA", web: "https://doi.org/10.1109/DRBSD56682.2022", program: "drbsd2022.txt", checked: true, host: sc}   # 8th DRBSD
+- {n: 9, year: 2023, dates: "November 2023", place: "Denver, Colorado, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "drbsd2023.txt", checked: true, host: sc}   # 9th DRBSD
+- {n: 10, year: 2024, dates: "November 2024", place: "Atlanta, Georgia, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "drbsd2024.txt", checked: true, host: sc}   # 10th DRBSD
+- {n: 11, year: 2025, dates: "November 2025", place: "St. Louis, Missouri, USA", web: "https://dblp.org/db/conf/sc/index.html", program: "drbsd2025.txt", checked: true, host: sc}   # 11th DRBSD

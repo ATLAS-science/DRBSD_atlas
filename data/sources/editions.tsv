@@ -1,0 +1,13 @@
+# One row per edition of DRBSD. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2017	1	isc	June 22, 2017	Frankfurt, Germany	https://doi.org/10.1007/978-3-319-67630-2
+2	2017	2	sc	November 17, 2017	Denver, Colorado, USA	https://web.njit.edu/~qliu/drbsd2.html
+3	2018	3	isc	June 28, 2018	Frankfurt, Germany	
+4	2018	4	sc	November 11, 2018	Dallas, Texas, USA	https://web.njit.edu/~qliu/drbsd4.html
+5	2019	5	sc	November 17, 2019	Denver, Colorado, USA	https://web.njit.edu/~qliu/drbsd5.html
+6	2020	6	sc	November 2020	online (SC20, Atlanta, Georgia, USA)	
+7	2021	7	sc	November 14, 2021	St. Louis, Missouri, USA	https://doi.org/10.1109/DRBSD-754563.2021
+8	2022	8	sc	November 2022	Dallas, Texas, USA	https://doi.org/10.1109/DRBSD56682.2022
+9	2023	9	sc	November 2023	Denver, Colorado, USA	https://dblp.org/db/conf/sc/index.html
+10	2024	10	sc	November 2024	Atlanta, Georgia, USA	https://dblp.org/db/conf/sc/index.html
+11	2025	11	sc	November 2025	St. Louis, Missouri, USA	https://dblp.org/db/conf/sc/index.html
