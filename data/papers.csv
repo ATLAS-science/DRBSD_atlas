@@ -1,0 +1,80 @@
+edition,year,kind,title,people,session,programme
+1,2017,paper,Toward Decoupling the Selection of Compression Algorithms from Quality Constraints,Julian M. Kunkel; Anastasiia Novikova; Eugen Betke; Armin Schaare,,drbsd2017.txt
+1,2017,paper,On the Scalability of Data Reduction Techniques in Current and Upcoming HPC Systems from an Application Perspective,Axel Huebl; René Widera; Felix Schmitt; Alexander Matthes; Norbert Podhorszki; Jong Youl Choi; Scott Klasky; Michael Bussmann,,drbsd2017.txt
+1,2017,paper,Toward a Multi-method Approach: Lossy Data Compression for Climate Simulation Data,Allison H. Baker; Haiying Xu; Dorit M. Hammerling; Shaomeng Li; John P. Clyne,,drbsd2017.txt
+1,2017,paper,Exploration of Pattern-Matching Techniques for Lossy Compression on Cosmology Simulation Data Sets,Dingwen Tao; Sheng Di; Zizhong Chen; Franck Cappello,,drbsd2017.txt
+2,2017,keynote,SKA: The Data Domino Enabled by DALiuGE,Andreas Wicenec,,drbsd2017b.txt
+2,2017,keynote,Facing the Big Data Challenge in the Fusion Code XGC,Choong-Seock Chang,,drbsd2017b.txt
+2,2017,paper,An Efficient Approach to Lossy Compression with Pointwise Relative Error Bound,Sheng Di; Dingwen Tao; Franck Cappello,,drbsd2017b.txt
+2,2017,paper,Data Reduction and Partitioning in an Extreme Scale GPU-Based Clustering Algorithm,Benjamin Welton; Barton P. Miller,,drbsd2017b.txt
+2,2017,paper,MGARD: A Multilevel Technique for Compression of Floating-Point Data,Mark Ainsworth; Ozan Tugluk; Ben Whitney,,drbsd2017b.txt
+2,2017,paper,Adaptive Compression to Improve I/O Performance for Climate Simulations,Swati Singhal; Alan Sussman,,drbsd2017b.txt
+2,2017,paper,Lean Visualization of Large Scale Tree-Based AMR Meshes,Guénolé Harel; Jacques-Bernard Lekien; Philippe P. Pébaÿ,,drbsd2017b.txt
+2,2017,paper,Contextual Compression of Large-Scale Wind Turbine Array Simulations,Kenny Gruchalla; Nicholas Brunhart-Lupo; Kristin Potter; John P. Clyne,,drbsd2017b.txt
+4,2018,invited,Perspectives on Data Reduction from ASCR,Laura Biven; Lucy Nowell,,drbsd2018b.txt
+4,2018,invited,Data Reduction Challenges in Coordinated Simulation and Experimental Fusion Science,Sean Dettrick,,drbsd2018b.txt
+4,2018,paper,Feature-Relevant Data Reduction for In Situ Workflows,Will Fox; Matthew Wolf; Jeremy Logan; Jong Youl Choi; Scott Klasky; Tahsin M. Kurç,,drbsd2018b.txt
+4,2018,paper,A Statistical Analysis of Compressed Climate Model Data,Andrew Poppick; Joseph Nardi; Noah Feldman; Allison H. Baker; Dorit M. Hammerling,,drbsd2018b.txt
+4,2018,paper,Exploring Best Lossy Compression Strategy By Combining SZ with Spatiotemporal Decimation,Xin Liang; Sheng Di; Sihuan Li; Dingwen Tao; Zizhong Chen; Franck Cappello,,drbsd2018b.txt
+4,2018,paper,Synthetic Data Generation for Evaluating Parallel I/O Compression Performance and Scalability,Sean B. Ziegeler; Christopher P. Stone,,drbsd2018b.txt
+4,2018,paper,Amplitude-Aware Lossy Compression for Quantum Circuit Simulation,Xin-Chuan Wu; Sheng Di; Franck Cappello; Hal Finkel; Yuri Alexeev; Frederic T. Chong,,drbsd2018b.txt
+4,2018,paper,A Study on Checkpoints Compression for Adjoint Computation,Kai-yuan Hou; Sri Hari Krishna Narayanan; Daniel Goldberg; Navjot Kukreja; Bogdan Nicolae; Paul D. Hovland,,drbsd2018b.txt
+5,2019,paper,Understanding Performance-Quality Trade-offs in Scientific Visualization Workflows with Lossy Compression,Jieyang Chen; David Pugmire; Matthew Wolf,,drbsd2019.txt
+5,2019,paper,A Collaborative Effort to Improve Lossy Compression Methods for Climate Data,Dorit M. Hammerling; Allison H. Baker; Alexander Pinard; Peter Lindstrom,,drbsd2019.txt
+5,2019,paper,PAVE: An In Situ Framework for Scientific Visualization and Machine Learning Coupling,Samuel Leventhal; Mark Kim; David Pugmire,,drbsd2019.txt
+5,2019,paper,A Co-Design Study Of Fusion Whole Device Modeling Using Code Coupling,Jong Youl Choi; Jeremy Logan; Kshitij Mehta,,drbsd2019.txt
+5,2019,paper,Analyzing the Performance and Accuracy of Lossy Checkpointing on Sub-Iteration of NWChem,Tasmia Reza; Jon C. Calhoun; Kristopher Keipert; Sheng Di; Franck Cappello; Xin Liang,,drbsd2019.txt
+5,2019,paper,Using Machine Learning to Reduce Ensembles of Geological Models for Oil and Gas Exploration,Anna Roubícková; Nick Brown; Oliver Brown,,drbsd2019.txt
+5,2019,paper,Exploring Lossy Compression of Gene Expression Matrices,Coleman B. McKnight; Alexandra L. Poulos; M. Reed Bender; Jon C. Calhoun; F. Alex Feltus,,drbsd2019.txt
+7,2021,talk,Data Science Efforts in the Exascale Computing Project,Douglas Kothe,,drbsd2021.txt
+7,2021,talk,Data Science and AI by Big Memory Supercomputer,Taisuke Boku,,drbsd2021.txt
+7,2021,talk,Prospects for Data Reduction in Climate Modeling,Robert Jacob,,drbsd2021.txt
+7,2021,talk,In Situ Anomaly Detection and Reduced Order Surrogate Models for DNS of Turbulent Combustion,Jackie Chen,,drbsd2021.txt
+7,2021,talk,Big Scientific Data Visual Analysis,Chris Johnson,,drbsd2021.txt
+7,2021,paper,Mitigating Catastrophic Forgetting in Deep Learning in a Streaming Setting Using Historical Summary,Sajal Dash; Junqi Yin; Mallikarjun Shankar; Feiyi Wang; Wu-chun Feng,,drbsd2021.txt
+7,2021,paper,Exploring Lossy Compressibility through Statistical Correlations of Scientific Datasets,David Krasowska; Julie Bessac; Robert Underwood; Jon C. Calhoun; Sheng Di; Franck Cappello,,drbsd2021.txt
+7,2021,paper,Understanding Effectiveness of Multi-Error-Bounded Lossy Compression for Preserving Ranges of Interest in Scientific Analysis,Yuanjian Lin; Sheng Di; Kai Zhao; Sian Jin; Cheng Wang; Kyle Chard; Dingwen Tao; Ian T. Foster; Franck Cappello,,drbsd2021.txt
+7,2021,paper,"PyParSVD: A streaming, distributed and randomized singular-value-decomposition library",Romit Maulik; Gianmarco Mengaldo,,drbsd2021.txt
+7,2021,paper,Productive and Performant Generic Lossy Data Compression with LibPressio,Robert Underwood; Victoriana Malvoso; Jon C. Calhoun; Sheng Di; Franck Cappello,,drbsd2021.txt
+7,2021,paper,"TributaryPCA: Distributed, Streaming PCA for In Situ Dimension Reduction with Application to Space Weather Simulations",Yu Wang; Natalie Klein; Steven Morley; Vania Jordanova; Michael Henderson; Ayan Biswas; Earl Lawrence,,drbsd2021.txt
+7,2021,paper,Unbalanced Parallel I/O: An Often-Neglected Side Effect of Lossy Scientific Data Compression,Xinying Wang; Lipeng Wan; Jieyang Chen; Qian Gong; Ben Whitney; Jinzhen Wang; Ana Gainaru; Qing Liu; Norbert Podhorszki; Dongfang Zhao; Feng Yan; Scott Klasky,,drbsd2021.txt
+8,2022,talk,Dealing With Unmanageable Data Sizes in Cosmology,Zarija Lukic,,drbsd2022.txt
+8,2022,talk,Compressed Number Representations for High-Performance Computing,Peter Lindstrom,,drbsd2022.txt
+8,2022,paper,Understanding the Effects of Modern Compressors on the Community Earth Science Model,Robert Underwood; Julie Bessac; Sheng Di; Franck Cappello,,drbsd2022.txt
+8,2022,paper,Analyzing the Impact of Lossy Data Reduction on Volume Rendering of Cosmology Data,Jinzhen Wang; Pascal Grosset; Terece L. Turton; James P. Ahrens,,drbsd2022.txt
+8,2022,paper,Exploring Data Reduction Techniques for Additive Manufacturing Analysis,Coleman Nichols; Megan Hickman Fulp; Nathan DeBardeleben; Jon C. Calhoun,,drbsd2022.txt
+8,2022,paper,What can real information content tell us about compressing climate model data?,Hayden Sather; Alexander Pinard; Allison H. Baker; Dorit M. Hammerling,,drbsd2022.txt
+8,2022,paper,Evaluating Nonuniform Reduction in HIP and SYCL on GPUs,Zheming Jin; Jeffrey S. Vetter,,drbsd2022.txt
+8,2022,paper,Understanding Impact of Lossy Compression on Derivative-related Metrics in Scientific Datasets,Zhaoyuan Su; Sheng Di; Ali Murat Gok; Yue Cheng; Franck Cappello,,drbsd2022.txt
+8,2022,paper,Dynamic Clustering-based Sharding in Distributed Deduplication Systems,Peng Zhou; Xiangyu Zou; Wen Xia,,drbsd2022.txt
+8,2022,paper,Characterization of Transform-Based Lossy Compression for HPC Datasets,Aekyeung Moon; Jiaxi Chen; Seung Woo Son; Minjun Kim,,drbsd2022.txt
+9,2023,paper,"What Operations can be Performed Directly on Compressed Arrays, and with What Error?",Tripti Agarwal; Harvey Dam; Ponnuswamy Sadayappan; Ganesh Gopalakrishnan; Dorra Ben Khalifa; Matthieu Martel,,drbsd2023.txt
+9,2023,paper,Lossy and Lossless Compression for BioFilm Optical Coherence Tomography (OCT),Max Henry Faykus; Jon C. Calhoun; Melissa C. Smith,,drbsd2023.txt
+9,2023,paper,Fast 2D Bicephalous Convolutional Autoencoder for Compressing 3D Time Projection Chamber Data,Yi Huang; Yihui Ren; Shinjae Yoo; Jin Huang,,drbsd2023.txt
+9,2023,paper,LibPressio-Predict: Flexible and Fast Infrastructure For Inferring Compression Performance,Robert Underwood; Sheng Di; Sian Jin; Md Hasanur Rahman; Arham Khan; Franck Cappello,,drbsd2023.txt
+9,2023,paper,Analyzing Impact of Data Reduction Techniques on Visualization for AMR Applications Using AMReX Framework,Daoce Wang; Jesus Pulido; Pascal Grosset; Jiannan Tian; James P. Ahrens; Dingwen Tao,,drbsd2023.txt
+9,2023,paper,Streaming Hardware Compressor Generator Framework,Kazutomo Yoshii; Tomohiro Ueno; Kentaro Sano; Antonino Miceli; Franck Cappello,,drbsd2023.txt
+10,2024,invited,Learning from Automatically Synthesized Compression Algorithms,Martin Burtscher,,drbsd2024.txt
+10,2024,paper,SZOps: Scalar Operations for Error-bounded Lossy Compressor for Scientific Data,Tripti Agarwal; Sheng Di; Jiajun Huang; Yafan Huang; Ganesh Gopalakrishnan; Robert Underwood; Kai Zhao; Xin Liang; Guanpeng Li; Franck Cappello,,drbsd2024.txt
+10,2024,paper,Filling the Void: Data-Driven Machine Learning-based Reconstruction of Sampled Spatiotemporal Scientific Simulation Data,Ayan Biswas; Aditi Mishra; Meghanto Majumder; Subhashis Hazarika; Alexander Most; Juan Castorena; Christopher Bryan; Patrick S. McCormick; James P. Ahrens; Earl Lawrence; Aric A. Hagberg,,drbsd2024.txt
+10,2024,paper,An Exploration of How Volume Rendering is Impacted by Lossy Data Reduction,Yanni Etchi; Daoce Wang; Pascal Grosset; Terece L. Turton; James P. Ahrens; David H. Rogers,,drbsd2024.txt
+10,2024,paper,FRSZ2 for In-Register Block Compression Inside GMRES on GPUs,Thomas Grützmacher; Robert Underwood; Sheng Di; Franck Cappello; Hartwig Anzt,,drbsd2024.txt
+10,2024,paper,Enabling Data Reduction for Flash-X Simulations,Rajeev Jain; Houjun Tang; Akash Dhruv; Suren Byna,,drbsd2024.txt
+10,2024,paper,Enhancing Lossy Compression Through Cross-Field Information for Scientific Applications,Youyuan Liu; Wenqi Jia; Taolue Yang; Miao Yin; Sian Jin,,drbsd2024.txt
+10,2024,paper,Shifting Between Compute and Memory Bounds: A Compression-Enabled Roofline Model,Ramasoumya Naraparaju; Tianyu Zhao; Yanting Hu; Dongfang Zhao; Luanzheng Guo; Nathan R. Tallent,,drbsd2024.txt
+10,2024,paper,BCSR on GPU: A Way Forward Extreme-scale Graph Processing on Accelerator-enabled Frontier Supercomputer,Naw Safrin Sattar; Hao Lu; Feiyi Wang,,drbsd2024.txt
+10,2024,paper,GPUFASTQLZ: An Ultra Fast Compression Methodology for Fastq Sequence Data on GPUs,Taolue Yang; Youyuan Liu; Bo Jiang; Sian Jin,,drbsd2024.txt
+10,2024,paper,Accelerating Viz Pipelines Using Near-Data Computing: An Early Experience,Qing Zheng; Brian Atkinson; Daoce Wang; Jason Lee; John Patchett; Dominic Manno; Gary Grider,,drbsd2024.txt
+11,2025,invited,Globus: Enabling Scalable and Sustainable Research for Data-Intensive Science,Kyle Chard,,drbsd2025.txt
+11,2025,paper,Design and Implementation of a Custom Hardware Accelerator for SZx Compression in Chipyard,Connor Bohannon; Kazutomo Yoshii; Sheng Di; Franck Cappello; Antonino Miceli,,drbsd2025.txt
+11,2025,paper,Characterizing the Performance of Parallel Data-Compression Algorithms across Compilers and GPUs,Brandon Alexander Burtchell; Martin Burtscher,,drbsd2025.txt
+11,2025,paper,Building n-Dimensional Trees for Resolution-Based Progressive Compression,Brandon Alexander Burtchell; Martin Burtscher,,drbsd2025.txt
+11,2025,paper,Evaluating Accuracy and Performance Tradeoffs in GPU Accelerated Single Cell RNA-seq Analysis,Cory Gardner; Seyun Jeong; Oam Khatavkar; Aiden Moon; Qinglei Cao; Tae-Hyuk Ahn,,drbsd2025.txt
+11,2025,paper,Data Management System Analysis for Distributed Computing Workloads,Kuan-Chieh Hsu; Sairam Sri Vatsavai; Ozgur O. Kilic; Sankha Dutta; Yihui Ren; David K. Park; Tatiana Korchuganova; Joseph Boudreau; Tasnuva Chowdhury; Shengyu Feng; Raees Ahmad Khan; Jaehyung Kim; Norbert Podhorszki; Scott Klasky; Tadashi Maeno; Paul Nilsson; Verena Ingrid Martinez Outschoorn; Frédéric Suter; Wei Yang; Yiming Yang; Shinjae Yoo; Alexei Klimentov; Adolfy Hoisie,,drbsd2025.txt
+11,2025,paper,Lightweight CNN-Based Artifact Reduction for Scientific Error-bounded Lossy Compression,Zizhe Jian; Pu Jiao; Bohan Zhang; Sheng Di; Xin Liang; Guanpeng Li; Huangliang Dai; Zizhong Chen; Franck Cappello,,drbsd2025.txt
+11,2025,paper,Compression Error Sensitivity Analysis for Different Experts in MoE Model Inference,Songkai Ma; Zhaorui Zhang; Sheng Di; Benben Liu; Xiaodong Yu; Xiaoyi Lu; Dan Wang,,drbsd2025.txt
+11,2025,paper,ASCRIBE-XR: Extended Reality for Visualization of Scientific Images,Ronald Pandolfi; Julian Todd; Jeffrey J. Donatelli; Daniela Ushizima,,drbsd2025.txt
+11,2025,paper,Benchmarking Cutting-Edge Scientific Error-Bounded Lossy Compressors on Correlation-Based Rate-Distortion,Ziwei Qiu; Jinyang Liu; Kai Zhao; Robert Underwood; Sheng Di,,drbsd2025.txt
+11,2025,paper,On the Compressibility of Floating-Point Data in Posit and IEEE-754 Representation,Andrew Rodriguez; Martin Burtscher,,drbsd2025.txt
+11,2025,paper,FZModules: A Heterogeneous Computing Framework for Customizable Scientific Data Compression Pipelines,Skyler Ruiter; Jiannan Tian; Fengguang Song,,drbsd2025.txt
+11,2025,paper,Integrating Distributed SQL Query Engines with Object-Based Computational Storage,Junghyun Ryu; Soon Hwang; Junhyeok Park; Seonghoon Ahn; Jeoungahn Park; Jeongjin Lee; Jinna Yang; Soonyeal Yang; Jungki Noh; Qing Zheng; Woosuk Chung; Hoshik Kim; Youngjae Kim,,drbsd2025.txt

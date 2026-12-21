@@ -1,0 +1,11 @@
+# DRBSD 2019 (5th DRBSD), held with SC 2019
+# source: https://web.njit.edu/~qliu/drbsd5.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Understanding Performance-Quality Trade-offs in Scientific Visualization Workflows with Lossy Compression | Jieyang Chen {Jieyang Chen Dblpbhaxddga}; David Pugmire {David Pugmire Dblpabxdhd}; Matthew Wolf {Matthew Wolf Dblpbfxede}
+A Collaborative Effort to Improve Lossy Compression Methods for Climate Data | Dorit M. Hammerling {Dorit M. Hammerling Dblpbicxabhd}; Allison H. Baker {Allison H. Baker Dblpdcxcdgc}; Alexander Pinard {Alexander Pinard Dblpchjxeegb}; Peter Lindstrom {Peter Lindstrom Dblpijxedbc}
+PAVE: An In Situ Framework for Scientific Visualization and Machine Learning Coupling | Samuel Leventhal {Samuel Leventhal Dblpcfexeebb}; Mark Kim {Mark Kim Dblpbbhxiehg}; David Pugmire {David Pugmire Dblpabxdhd}
+A Co-Design Study Of Fusion Whole Device Modeling Using Code Coupling | Jong Youl Choi {Jong Youl Choi Dblpfexeigb}; Jeremy Logan {Jeremy Logan Dblpffxgfjj}; Kshitij Mehta {Kshitij Mehta Dblpahxbbebh}
+Analyzing the Performance and Accuracy of Lossy Checkpointing on Sub-Iteration of NWChem | Tasmia Reza {Tasmia Reza Dblpccdxjjca}; Jon Calhoun {Jon C. Calhoun Dblpcfcxhbfg}; Kristopher Keipert {Kristopher Keipert Dblpbhexebgj}; Sheng Di {Sheng Di Dblphgxgeej}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}; Xin Liang {Xin Liang Dblpdbxhehf}
+Using Machine Learning to Reduce Ensembles of Geological Models for Oil and Gas Exploration | Anna Roubícková {Anna Roubícková Dblpbdaxdghe}; Nick Brown {Nick Brown Dblpbcdxgbbhyc}; Oliver Brown {Oliver Brown Dblpefaxjeia}
+Exploring Lossy Compression of Gene Expression Matrices | Coleman B. McKnight {Coleman B. McKnight Dblpcigxgehj}; Alexandra L. Poulos {Alexandra L. Poulos Dblpcdcxbbbf}; M. Reed Bender {M. Reed Bender Dblpcjfxghhi}; Jon C. Calhoun {Jon C. Calhoun Dblpcfcxhbfg}; F. Alex Feltus {F. Alex Feltus Dblpfdxiiae}

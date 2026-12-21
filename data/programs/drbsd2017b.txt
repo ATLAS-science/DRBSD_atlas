@@ -1,0 +1,12 @@
+# DRBSD 2017 (2nd DRBSD), held with SC 2017
+# source: https://web.njit.edu/~qliu/drbsd2.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote SKA: The Data Domino Enabled by DALiuGE | Andreas Wicenec {Andreas Wicenec Dblpbbjxfaac}
+@keynote Facing the Big Data Challenge in the Fusion Code XGC | Choong-Seock Chang {Choong-Seock Chang Dblpbbhxhfbi}
+An Efficient Approach to Lossy Compression with Pointwise Relative Error Bound | Sheng Di {Sheng Di Dblphgxgeej}; Dingwen Tao {Dingwen Tao Dblpbgcxaiac}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+Data Reduction and Partitioning in an Extreme Scale GPU-Based Clustering Algorithm | Benjamin Welton {Benjamin Welton Dblpgexbadgh}; Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}
+MGARD: A Multilevel Technique for Compression of Floating-Point Data | Mark Ainsworth {Mark Ainsworth Dblpdexfjc}; Ozan Tugluk {Ozan Tugluk Dblpcaexffcj}; Ben Whitney {Ben Whitney Dblpcadxaicd}
+Adaptive Compression to Improve I/O Performance for Climate Simulations | Swati Singhal {Swati Singhal Dblpdgxjcfg}; Alan Sussman {Alan Sussman Dblpsxalansussman}
+Lean Visualization of Large Scale Tree-Based AMR Meshes | Guénolé Harel {Guénolé Harel Dblpbjfxgbfc}; Jacques-Bernard Lekien {Jacques-Bernard Lekien Dblpbjfxgaif}; Philippe P. Pébaÿ {Philippe P. Pébaÿ Dblpdjxdjdg}
+Contextual Compression of Large-Scale Wind Turbine Array Simulations | Kenny Gruchalla {Kenny Gruchalla Dblpcexcgbg}; Nicholas Brunhart-Lupo {Nicholas Brunhart-Lupo Dblpbbixchec}; Kristin Potter {Kristin Potter Dblpcexdjfh}; John Clyne {John Clyne Dblpbgxbced}

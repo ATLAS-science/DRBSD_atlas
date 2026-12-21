@@ -1,0 +1,12 @@
+# DRBSD 2018 (4th DRBSD), held with SC 2018
+# source: https://web.njit.edu/~qliu/drbsd4.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Perspectives on Data Reduction from ASCR | Laura Biven {Laura Biven Dblpebaxffad}; Lucy Nowell
+@invited Data Reduction Challenges in Coordinated Simulation and Experimental Fusion Science | Sean Dettrick
+Feature-Relevant Data Reduction for In Situ Workflows | Will Fox {Will Fox Dblpcdjxabib}; Matthew Wolf {Matthew Wolf Dblpbfxede}; Jeremy Logan {Jeremy Logan Dblpffxgfjj}; Jong Youl Choi {Jong Youl Choi Dblpfexeigb}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}
+A Statistical Analysis of Compressed Climate Model Data | Andrew Poppick {Andrew Poppick Dblpchjxecjh}; Joseph Nardi {Joseph Nardi Dblpjhxbaaa}; Noah Feldman {Noah Feldman Dblpchjxeicd}; Allison H. Baker {Allison H. Baker Dblpdcxcdgc}; Dorit M. Hammerling {Dorit M. Hammerling Dblpbicxabhd}
+Exploring Best Lossy Compression Strategy By Combining SZ with Spatiotemporal Decimation | Xin Liang {Xin Liang Dblpdbxhehf}; Sheng Di {Sheng Di Dblphgxgeej}; Sihuan Li {Sihuan Li Dblpbiexjbej}; Dingwen Tao {Dingwen Tao Dblpbgcxaiac}; Zizhong Chen {Zizhong Chen Dblpggxfehe}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+Synthetic Data Generation for Evaluating Parallel I/O Compression Performance and Scalability | Sean B. Ziegeler {Sean B. Ziegeler Dblpaaxfcjd}; Christopher P. Stone {Christopher P. Stone Dblpbcjxfejg}
+Amplitude-Aware Lossy Compression for Quantum Circuit Simulation | Xin-Chuan Wu {Xin-Chuan Wu Dblpcdaxeeig}; Sheng Di {Sheng Di Dblphgxgeej}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}; Hal Finkel {Hal Finkel Dblpbcbxcbhf}; Yuri Alexeev {Yuri Alexeev Dblpgfxcfcd}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+A Study on Checkpoints Compression for Adjoint Computation | Kai-yuan Hou {Kai-yuan Hou Dblpgcxbbbd}; Sri Hari Krishna Narayanan {Sri Hari Krishna Narayanan Dblpgaxifi}; Daniel Goldberg {Daniel Goldberg Dblpcfcxbaae}; Navjot Kukreja {Navjot Kukreja Dblpbifxaejd}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}; Paul D. Hovland {Paul D. Hovland Dblphjxdbed}

@@ -1,0 +1,14 @@
+# DRBSD 2022 (8th DRBSD), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages); dblp (conf/ws-drbsd) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@talk Dealing With Unmanageable Data Sizes in Cosmology | Zarija Lukic {Zarija Lukic Dblpecxjjbi}
+@talk Compressed Number Representations for High-Performance Computing | Peter Lindstrom {Peter Lindstrom Dblpijxedbc}
+Understanding the Effects of Modern Compressors on the Community Earth Science Model | Robert Underwood {Robert Underwood Dblpbhixgcab}; Julie Bessac {Julie Bessac Dblpcaexffid}; Sheng Di {Sheng Di Dblphgxgeej}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+Analyzing the Impact of Lossy Data Reduction on Volume Rendering of Cosmology Data | Jinzhen Wang {Jinzhen Wang Dblpbfgxjjdj}; Pascal Grosset {Pascal Grosset Dblpcgcxdcfi}; Terece L. Turton {Terece L. Turton Dblpbhjxfagg}; James P. Ahrens {James P. Ahrens Dblpiixcfji}
+Exploring Data Reduction Techniques for Additive Manufacturing Analysis | Coleman Nichols {Coleman Nichols Dblpdeaxbadj}; Megan Hickman Fulp {Megan Hickman Fulp Dblpchaxihdi}; Nathan DeBardeleben {Nathan DeBardeleben Dblpigxidd}; Jon C. Calhoun {Jon C. Calhoun Dblpcfcxhbfg}
+What can real information content tell us about compressing climate model data? | Hayden Sather {Hayden Sather Dblpdeaxbabe}; Alexander Pinard {Alexander Pinard Dblpchjxeegb}; Allison H. Baker {Allison H. Baker Dblpdcxcdgc}; Dorit M. Hammerling {Dorit M. Hammerling Dblpbicxabhd}
+Evaluating Nonuniform Reduction in HIP and SYCL on GPUs | Zheming Jin {Zheming Jin Dblpbcexjece}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}
+Understanding Impact of Lossy Compression on Derivative-related Metrics in Scientific Datasets | Zhaoyuan Su {Zhaoyuan Su Dblpcchxagca}; Sheng Di {Sheng Di Dblphgxgeej}; Ali Murat Gok {Ali Murat Gok Dblpcaaxacjb}; Yue Cheng {Yue Cheng Dblpcaxhhhyb}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+Dynamic Clustering-based Sharding in Distributed Deduplication Systems | Peng Zhou {Peng Zhou Dblpcdxficdyf}; Xiangyu Zou {Xiangyu Zou Dblpceaxccbi}; Wen Xia {Wen Xia Dblpbbjxcgff}
+Characterization of Transform-Based Lossy Compression for HPC Datasets | Aekyeung Moon {Aekyeung Moon Dblpcaixahed}; Jiaxi Chen {Jiaxi Chen Dblpeexbahgd}; Seung Woo Son {Seung Woo Son Dblpehxgbhbyb}; Minjun Kim {Minjun Kim Dblphfxbaddd}

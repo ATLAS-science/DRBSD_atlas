@@ -1,0 +1,21 @@
+# Settings of the DRBSD atlas. Read by tools/build_atlas.py.
+id: drbsd
+short: "DRBSD"
+name: "International Workshop on Data Analysis and Reduction for Big Scientific Data"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/DRBSD_atlas
+site: https://zebozebo702.github.io/DRBSD_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at DRBSD, the International Workshop on Data Analysis and Reduction for Big Scientific Data:
+  a workshop on making the huge data of scientific simulations and experiments smaller (compression, reduction) and analysing it. It began in 2017 with ISC in Frankfurt; in 2017 and 2018 it met twice a year, with ISC in June and with SC in November, and since 2019 it has met with SC only.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of ISC 2018 (DRBSD-3) and SC 2020 (DRBSD-6), the talks of several years, and the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

@@ -1,0 +1,8 @@
+# DRBSD 2017 (1st DRBSD), held with ISC 2017
+# source: dblp (conf/supercomputer) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Toward Decoupling the Selection of Compression Algorithms from Quality Constraints | Julian M. Kunkel {Julian M. Kunkel Dblpgbxbeai}; Anastasiia Novikova {Anastasiia Novikova Dblpcahxcdad}; Eugen Betke {Eugen Betke Dblpbgdxjicb}; Armin Schaare {Armin Schaare Dblpcahxccia}
+On the Scalability of Data Reduction Techniques in Current and Upcoming HPC Systems from an Application Perspective | Axel Huebl {Axel Huebl Dblpbhgxffji}; René Widera {René Widera Dblpbcbxbjef}; Felix Schmitt {Felix Schmitt Dblpdifxhhefye}; Alexander Matthes {Alexander Matthes Dblpbjaxhhhc}; Norbert Podhorszki {Norbert Podhorszki Dblpcixcha}; Jong Youl Choi {Jong Youl Choi Dblpfexeigb}; Scott Klasky {Scott Klasky Dblpedxbhfd}; Michael Bussmann {Michael Bussmann Dblpgexefjh}
+Toward a Multi-method Approach: Lossy Data Compression for Climate Simulation Data | Allison H. Baker {Allison H. Baker Dblpdcxcdgc}; Haiying Xu {Haiying Xu Dblpdexeej}; Dorit M. Hammerling {Dorit M. Hammerling Dblpbicxabhd}; Shaomeng Li {Shaomeng Li Dblpjjxdbfh}; John P. Clyne {John Clyne Dblpbgxbced}
+Exploration of Pattern-Matching Techniques for Lossy Compression on Cosmology Simulation Data Sets | Dingwen Tao {Dingwen Tao Dblpbgcxaiac}; Sheng Di {Sheng Di Dblphgxgeej}; Zizhong Chen {Zizhong Chen Dblpggxfehe}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}

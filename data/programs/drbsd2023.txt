@@ -1,0 +1,10 @@
+# DRBSD 2023 (9th DRBSD), held with SC 2023
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+What Operations can be Performed Directly on Compressed Arrays, and with What Error? | Tripti Agarwal {Tripti Agarwal Dblpcfcxfbde}; Harvey Dam {Harvey Dam Dblpdejxcfce}; Ponnuswamy Sadayappan {Ponnuswamy Sadayappan Dblpsxpsadayappan}; Ganesh Gopalakrishnan {Ganesh Gopalakrishnan Dblpgxggopalakrishnan}; Dorra Ben Khalifa {Dorra Ben Khalifa Dblpcgexcfjc}; Matthieu Martel {Matthieu Martel Dblpicxdhde}
+Lossy and Lossless Compression for BioFilm Optical Coherence Tomography (OCT) | Max Henry Faykus {Max Henry Faykus Dblpddjxhghi}; Jon Calhoun {Jon C. Calhoun Dblpcfcxhbfg}; Melissa C. Smith {Melissa C. Smith Dblpijxdjja}
+Fast 2D Bicephalous Convolutional Autoencoder for Compressing 3D Time Projection Chamber Data | Yi Huang {Yi Huang Dblpbfxgaeaybj}; Yihui Ren {Yihui Ren Dblpbfdxbjbd}; Shinjae Yoo {Shinjae Yoo Dblpgjxbagc}; Jin Huang {Jin Huang Dblpejxceii}
+LibPressio-Predict: Flexible and Fast Infrastructure For Inferring Compression Performance | Robert Underwood {Robert Underwood Dblpbhixgcab}; Sheng Di {Sheng Di Dblphgxgeej}; Sian Jin {Sian Jin Dblpbhjxccig}; Md Hasanur Rahman {Md Hasanur Rahman Dblpdaexfgig}; Arham Khan {Arham Khan Dblpdeaxeaga}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
+Analyzing Impact of Data Reduction Techniques on Visualization for AMR Applications Using AMReX Framework | Daoce Wang {Daoce Wang Dblpccdxcbji}; Jesus Pulido {Jesus Pulido Dblpajxihfb}; Pascal Grosset {Pascal Grosset Dblpcgcxdcfi}; Jiannan Tian {Jiannan Tian Dblpcdexiege}; James P. Ahrens {James P. Ahrens Dblpiixcfji}; Dingwen Tao {Dingwen Tao Dblpbgcxaiac}
+Streaming Hardware Compressor Generator Framework | Kazutomo Yoshii {Kazutomo Yoshii Dblpdexbeg}; Tomohiro Ueno {Tomohiro Ueno Dblpbchxbcbc}; Kentaro Sano {Kentaro Sano Dblpgcxgjj}; Antonino Miceli {Antonino Miceli Dblpcjdxjccb}; Franck Cappello {Franck Cappello Dblpcxfranckcappello}
