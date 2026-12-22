@@ -1,6 +1,6 @@
 # DRBSD Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/DRBSD_atlas/**
+**Open the atlas: https://atlas-science.github.io/DRBSD_atlas/**
 
 A map of the people of **DRBSD, the International Workshop on Data Analysis and Reduction for Big Scientific Data**: a workshop on making the huge data of scientific simulations and experiments smaller (compression, reduction) and analysing it.
 
